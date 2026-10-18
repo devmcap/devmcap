@@ -1,31 +1,46 @@
-# 👨🏽‍💻 Miguel Angel Molina
-<img align="right" alt="gif" width="250px" style="padding-right:10px;" src="https://camo.githubusercontent.com/2366b34bb903c09617990fb5fff4622f3e941349e846ddb7e73df872a9d21233/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,100:4f7d1c&height=180&section=header&text=devmcap&fontColor=c8fa5f&fontSize=60&animation=fadeIn" />
 
-**`Junior Developer`**
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=C8FA5F&center=true&vCenter=true&width=600&lines=Hi,+I'm+Miguel+Molina+%F0%9F%91%8B;Building+things+that+work.;Then+making+them+better." alt="Typing intro" />
+</div>
 
-I am a junior web developer, currently working on my personal projects and trying to improve my skills everyday. 
+<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Developer at work" />
 
----
+### 👨🏽‍💻 About me
 
-### 🛠️ Languages and Tools
+**Developer.** I build backend systems in Python. AI agents are a core part of how I work — they let me move across the whole stack and go wherever a problem needs me.
 
-<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-<img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="Linux" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-<img align="left" alt="HTML" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-<img align="left" alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
-<img align="left" alt="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-<img align="left" alt="Bash" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
-<img align="left" alt="MySQL" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" />
-<img align="left" alt="Php" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" />
+- 🐍 Backend with **Python**, FastAPI and Flask
+- 🤖 Working with **AI agents** every day (Claude Code)
+- 🌐 Portfolio: **[devmcap.vercel.app](https://devmcap.vercel.app)**
 
+<br clear="right" />
 
-<br />
+<img width="100%" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" />
 
-#
+### 🛠️ Stack
 
-### 📲 Social media
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,mysql,react,ts,vite,git,linux,bash,vercel&theme=dark" alt="Stack" />
+</p>
 
-<a href="https://www.linkedin.com/in/miguel-%C3%A1ngel-molina-capit%C3%A1n-66620523a/" target="_blank">
-<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" alt="GSAP" />
+</p>
+
+<img width="100%" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" />
+
+### 🚀 Projects
+
+- **[devmcap](https://devmcap.vercel.app)** — my portfolio. A scroll-driven site built from scratch with React, TypeScript, GSAP and Lenis.
+<!-- Añade aquí finance-api con una línea: qué hace y con qué está hecho. -->
+
+### 📫 Contact
+
+<p align="left">
+  <a href="https://devmcap.vercel.app"><img src="https://img.shields.io/badge/devmcap.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=c8fa5f" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mmlcap"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4f7d1c,100:080808&height=120&section=footer" />
