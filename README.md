@@ -1,46 +1,27 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,100:4f7d1c&height=180&section=header&text=devmcap&fontColor=c8fa5f&fontSize=60&animation=fadeIn" />
+<a href="https://streak-stats.demolab.com"><img align="right" width="340" src="https://streak-stats.demolab.com?user=devmcap&hide_border=true&background=0d1117&stroke=30363d&ring=c8fa5f&fire=c8fa5f&currStreakNum=c8fa5f&currStreakLabel=c8fa5f&sideNums=e6edf3&sideLabels=8b949e&dates=8b949e" alt="GitHub streak" /></a>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=C8FA5F&center=true&vCenter=true&width=600&lines=Hi,+I'm+Miguel+Molina+%F0%9F%91%8B;Building+things+that+work.;Then+making+them+better." alt="Typing intro" />
-</div>
+## Miguel Molina
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Developer at work" />
+**Backend developer** · Python / FastAPI
 
-### 👨🏽‍💻 About me
+I design, build and ship, from the first schema to the last deploy.
+Currently focused on **[habit-tracker](https://github.com/devmcap/habit_tracker)**.
 
-**Developer.** I build backend systems in Python. AI agents are a core part of how I work — they let me move across the whole stack and go wherever a problem needs me.
-
-- 🐍 Backend with **Python**, FastAPI and Flask
-- 🤖 Working with **AI agents** every day (Claude Code)
-- 🌐 Portfolio: **[devmcap.vercel.app](https://devmcap.vercel.app)**
+![Python](https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=c8fa5f)
+![FastAPI](https://img.shields.io/badge/FastAPI-21262d?style=flat-square&logo=fastapi&logoColor=c8fa5f)
+![Flask](https://img.shields.io/badge/Flask-21262d?style=flat-square&logo=flask&logoColor=c8fa5f)
+![MySQL](https://img.shields.io/badge/MySQL-21262d?style=flat-square&logo=mysql&logoColor=c8fa5f)
+![React](https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=c8fa5f)
+![TypeScript](https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=c8fa5f)
+![Linux](https://img.shields.io/badge/Linux-21262d?style=flat-square&logo=linux&logoColor=c8fa5f)
+![Claude Code](https://img.shields.io/badge/Claude_Code-21262d?style=flat-square&logo=claude&logoColor=c8fa5f)
 
 <br clear="right" />
 
-<img width="100%" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devmcap/devmcap/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devmcap/devmcap/output/snake.svg" />
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/devmcap/devmcap/output/snake.svg" />
+</picture>
 
-### 🛠️ Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,mysql,react,ts,vite,git,linux,bash,vercel&theme=dark" alt="Stack" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" alt="GSAP" />
-</p>
-
-<img width="100%" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" />
-
-### 🚀 Projects
-
-- **[devmcap](https://devmcap.vercel.app)** — my portfolio. A scroll-driven site built from scratch with React, TypeScript, GSAP and Lenis.
-<!-- Añade aquí finance-api con una línea: qué hace y con qué está hecho. -->
-
-### 📫 Contact
-
-<p align="left">
-  <a href="https://devmcap.vercel.app"><img src="https://img.shields.io/badge/devmcap.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=c8fa5f" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/mmlcap"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4f7d1c,100:080808&height=120&section=footer" />
+[Portfolio](https://devmcap.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mmlcap)
