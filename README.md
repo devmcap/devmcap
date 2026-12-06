@@ -1,6 +1,6 @@
 <a href="https://streak-stats.demolab.com"><img align="right" width="340" src="https://streak-stats.demolab.com?user=devmcap&hide_border=true&background=0d1117&stroke=30363d&ring=c8fa5f&fire=c8fa5f&currStreakNum=c8fa5f&currStreakLabel=c8fa5f&sideNums=e6edf3&sideLabels=8b949e&dates=8b949e" alt="GitHub streak" /></a>
 
-## Miguel Molina
+### Miguel Molina
 
 **Backend developer** · Python / FastAPI
 
